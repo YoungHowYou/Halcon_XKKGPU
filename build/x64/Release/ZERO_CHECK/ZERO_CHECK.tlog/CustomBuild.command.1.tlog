@@ -1,0 +1,10 @@
+^D:\DESKTOP\SOURCE\HALCON_EXTENSION\HALCON_XKKGPU\BUILD\CMAKEFILES\3154FE8B9F8583290FB42ADA1C4809A7\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/Desktop/Source/Halcon_Extension/Halcon_XKKGPU -BD:/Desktop/Source/Halcon_Extension/Halcon_XKKGPU/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Desktop/Source/Halcon_Extension/Halcon_XKKGPU/build/Halcon_XKKGPU.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

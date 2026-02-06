@@ -1,0 +1,24 @@
+^D:\DESKTOP\SOURCE\HALCON_EXTENSION\HALCON_XKKGPU\BUILD\CMAKEFILES\0AE3B56E4C6302EEE2BA10133943F2B9\HCHALCON_XKK.C.RULE
+setlocal
+cd D:\Desktop\Source\Halcon_Extension\Halcon_XKKGPU\build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\young\AppData\Local\Programs\MVTec\HALCON-24.11-Progress-Steady\bin\x64-win64\hcomp.exe -u -C -pHalcon_XKK D:\Desktop\Source\Halcon_Extension\Halcon_XKKGPU\def\Halcon_XKK.def
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\DESKTOP\SOURCE\HALCON_EXTENSION\HALCON_XKKGPU\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/Desktop/Source/Halcon_Extension/Halcon_XKKGPU -BD:/Desktop/Source/Halcon_Extension/Halcon_XKKGPU/build --check-stamp-file D:/Desktop/Source/Halcon_Extension/Halcon_XKKGPU/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

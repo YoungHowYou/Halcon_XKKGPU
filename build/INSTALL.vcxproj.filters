@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Desktop\Source\Halcon_Extension\Halcon_XKKGPU\build\CMakeFiles\3154fe8b9f8583290fb42ada1c4809a7\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E6289F0A-E0E8-3024-B704-24B353E05433}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

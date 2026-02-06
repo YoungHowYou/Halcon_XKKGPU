@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Desktop\Source\Halcon_Extension\Halcon_XKKGPU\build\HHalcon_XKKGPU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Desktop\Source\Halcon_Extension\Halcon_XKKGPU\source\Halcon_XKK.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Desktop\Source\Halcon_Extension\Halcon_XKKGPU\source\Halcon_XKK.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\Desktop\Source\Halcon_Extension\Halcon_XKKGPU\include\Halcon_XKK.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Desktop\Source\Halcon_Extension\Halcon_XKKGPU\def\Halcon_XKK.def">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Desktop\Source\Halcon_Extension\Halcon_XKKGPU\build\CMakeFiles\0ae3b56e4c6302eee2ba10133943f2b9\HHalcon_XKKGPU.c.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Desktop\Source\Halcon_Extension\Halcon_XKKGPU\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E6289F0A-E0E8-3024-B704-24B353E05433}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{56862308-4262-333C-A18F-54CEEBB60B80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{AB3D7401-4A07-3947-9E7F-72F8FC77AA9B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

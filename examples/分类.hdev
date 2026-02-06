@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="23.11.0.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>create_dict (DictHandle)</l>
+<l>	set_dict_tuple(DictHandle, '工程路径', './Model_cls.m')//工程路径</l>
+<l>	set_dict_tuple(DictHandle, '批处理数', 1)//填1就行了</l>
+<l>	set_dict_tuple(DictHandle, '使用设备', 0)//0代表cpu</l>
+<l>	set_dict_tuple(DictHandle, '推理设备索引', 0)//0代表用cpu，1代表用核显</l>
+<l>	set_dict_tuple(DictHandle, '工程序号',0)//</l>
+<l>DnnInfer_Init (DictHandle)</l>
+<c></c>
+<l>read_image (Image, './391109#20250217121206248#隐裂#168#109#104#167.8.bmp')</l>
+<l>* compose3 (Image, Image, Image, MultiChannelImage)</l>
+<l>set_dict_object (Image, DictHandle, '输入图')</l>
+<l>* set_dict_tuple(DictHandle, '工程序号', 0)//0代表用cpu，1代表用核显</l>
+<c></c>
+<l>    DnnInfer_Seg_Infer (outimage, DictHandle)</l>
+<c></c>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>
